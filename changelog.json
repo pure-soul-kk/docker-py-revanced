@@ -1,1 +1,32 @@
-{}
+{
+    "ReVanced/GmsCore": {
+        "ResourceName": "[ReVanced/GmsCore](https://github.com/ReVanced/GmsCore/releases/tag/v0.3.13.2.250932)",
+        "Version": "v0.3.13.2.250932",
+        "Changelog": "# Download\r\n\r\n| Default | Huawei |\r\n| -------- | -------- |\r\n| [Download](https://github.com/ReVanced/GmsCore/releases/download/v0.3.13.2.250932/app.revanced.android.gms-250932004-signed.apk) |  [Download](https://github.com/ReVanced/GmsCore/releases/download/v0.3.13.2.250932/app.revanced.android.gms-250932004-hw-signed.apk) |\r\n",
+        "PublishedOn": "2026-02-16T01:57:27Z"
+    },
+    "REAndroid/APKEditor": {
+        "ResourceName": "[REAndroid/APKEditor](https://github.com/REAndroid/APKEditor/releases/tag/V1.4.9)",
+        "Version": "V1.4.9",
+        "Changelog": "## What's Changed\r\n* Fix: Merging issue #228 \r\n* Fix: Smali wide register handling #229 \r\n\r\n\r\n**Full Changelog**: https://github.com/REAndroid/APKEditor/compare/V1.4.8...V1.4.9",
+        "PublishedOn": "2026-05-19T11:25:01Z"
+    },
+    "MorpheApp/morphe-cli": {
+        "ResourceName": "[MorpheApp/morphe-cli](https://github.com/MorpheApp/morphe-desktop/releases/tag/v2.6.3)",
+        "Version": "v2.6.3",
+        "Changelog": "## [2.6.3](https://github.com/MorpheApp/morphe-desktop/compare/v2.6.2...v2.6.3) (2026-12-03)\n\n\n### Bug Fixes\n\n* Update Patcher dependency ([e4e4f2c](https://github.com/MorpheApp/morphe-desktop/commit/e4e4f2cad7f9da60a61f133c8667d285b450e966))\n",
+        "PublishedOn": "2026-12-03T08:59:34Z"
+    },
+    "anddea/revanced-patches": {
+        "ResourceName": "[anddea/revanced-patches](https://github.com/anddea/revanced-patches/releases/tag/v5.0.0-dev.1)",
+        "Version": "v5.0.0-dev.1",
+        "Changelog": "[Add to Reseam Manager](https://reseam.app/add/?url=https%3A%2F%2Fgithub.com%2Fanddea%2Frevanced-patches)\r\n\r\n# [5.0.0-dev.1](https://github.com/anddea/revanced-patches/compare/v4.4.0-dev.9...v5.0.0-dev.1) (2026-12-02)\r\n\r\n\r\n### Bug Fixes\r\n\r\n* **YouTube - Voice-over translation:** Recover failed audio and gate stale seeks ([#1955](https://github.com/anddea/revanced-patches/issues/1955)) ([0e429b8](https://github.com/anddea/revanced-patches/commit/0e429b849be7b479150f663c34742ada863c021d))\r\n* **YouTube & YouTube Music:** Do not stall requests on a network that drops IPv6 traffic ([#1957](https://github.com/anddea/revanced-patches/issues/1957)) ([d061ba5](https://github.com/anddea/revanced-patches/commit/d061ba534ca95dde8720c83a3d91242f62769e52))\r\n\r\n\r\n### Code Refactoring\r\n\r\n* Migrate to Reseam patcher ([9d2d129](https://github.com/anddea/revanced-patches/commit/9d2d12975c02201dd4bec8e7f5f9b6f8115ae99e))\r\n\r\n\r\n### Features\r\n\r\n* **YouTube\u00a0 Music:** Add `Apple Music animated artwork` patch ([cb7dc2c](https://github.com/anddea/revanced-patches/commit/cb7dc2c77cf3db688252d5d0eb7a708bdb8e4ab8))\r\n* **YouTube & YouTube Music:** Add `Glass menus` patch ([83b6395](https://github.com/anddea/revanced-patches/commit/83b6395f872e59e7d75532a13ff4a7d3f7aa6950))\r\n\r\n\r\n### BREAKING CHANGES\r\n\r\n* Patches are now migrated to [Reseam](https://reseam.app/download/) patcher\r\n\r\n> [!WARNING]\r\n> - This update involves a heavy refactor, so some features may be broken if anything was missed.\r\n> - Settings backups have changed from `.txt` to `.json`. Old `.txt` backups are still accepted, though some previously exported settings might not import properly.\r\n",
+        "PublishedOn": "2026-12-02T15:11:36Z"
+    },
+    "MorpheApp/morphe-patches": {
+        "ResourceName": "[MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.4)",
+        "Version": "v2.6.0-dev.4",
+        "Changelog": "## [2.6.0-dev.4](https://github.com/MorpheApp/morphe-patches/compare/v2.6.0-dev.3...v2.6.0-dev.4) (2026-12-07)\n\n### \u2728 New Features\n\n* **Reddit - Customize navigation bar:** Up-to-date presets, HarmonyOS preset and My preset ([#6027](https://github.com/MorpheApp/morphe-patches/issues/6027)) ([7221ad2](https://github.com/MorpheApp/morphe-patches/commit/7221ad2c2b7a3a119578add662a4cb10b0de6a1c))\n\n### \ud83d\udc1b Bug Fixes\n\n* **YouTube Music - Remember shuffle state:** Shuffle is not applied when playing from a playlist page ([5a0e0b7](https://github.com/MorpheApp/morphe-patches/commit/5a0e0b7bc354a3fb2914ac1fdddc3b6003a00e61))\n",
+        "PublishedOn": "2026-12-07T11:15:58Z"
+    }
+}
